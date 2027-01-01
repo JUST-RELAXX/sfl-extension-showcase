@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sunflower Land Game Extension! | Built in 24 Days, Coming Soon to Browser Stores</title>
+  <meta name="description" content="From a tiny Desert Digging helper to a complete read-only Sunflower Land companion in 24 days. Full visual walkthrough across 30 real screenshots.">
+  <link rel="icon" type="image/png" href="assets/icon128.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="logo-badge">
+          <img src="assets/icon128.png" alt="Extension Flower Logo" class="pixel-art" width="28" height="28">
+        </span>
+        <span class="brand-meta">
+          <span class="brand-title">The Sunflower Land Game Extension!</span>
+          <span class="brand-sub">Visual Walkthrough &amp; 24-Day Build Story</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Walkthrough chapters">
+        <a class="nav-link" href="#story">Story</a>
+        <a class="nav-link" href="#overview">Overview</a>
+        <a class="nav-link" href="#market">Market &amp; Ledger</a>
+        <a class="nav-link" href="#deliveries">Deliveries &amp; Season</a>
+        <a class="nav-link" href="#world">World HUD</a>
+        <a class="nav-link" href="#pets-basket">Pets, Basket &amp; Shrines</a>
+        <a class="nav-link" href="#digging">Digging Solver</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="btn btn-icon" id="themeToggle" type="button" title="Toggle Dark Espresso / Light Parchment">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <span id="themeLabel">Parchment Light</span>
+        </button>
+        <a class="btn btn-primary" href="#overview">Explore Screens</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO + SCREEN #01 -->
+    <section class="hero">
+      <div class="container hero-top-grid">
+        <div>
+          <div class="eyebrow-row">
+            <span class="pill pill-green"><span class="dot-live"></span> Coming Soon to Extension Web Stores</span>
+            <span class="pill">24 Days Built &middot; Dec 9 &ndash; Jan 1</span>
+          </div>
+
+          <h1>
+            No more messy maths.<br>
+            <span class="highlight">Live HUD overlays + SFL numbers in one place.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I started out just wanting a cleaner Desert Digging helper so I wouldn&rsquo;t waste Sand Shovels. Over the next 24 days, I kept amplifying it piece by piece, putting live in-game HUD overlays right at the heart of the extension, plus tax-aware P2P valuation, Pet energy ratios, Delivery profit flags, World HUD readiness, and step-by-step ingredient breakdowns, until it became the full companion suite I always wished existed while playing Sunflower Land.
+          </p>
+
+          <div class="teaser-banner">
+            <strong>Heads up: this isn&rsquo;t even 100% of the extension!</strong> These 30 screens only scratch the surface of what&rsquo;s packed inside. Custom Watchlists with desktop popup alerts, full boost-calibrated Calculators, Skill Lab, Fishing, Potion House, Friend Profit Races, and plenty more features are being saved as a surprise when we launch in extension stores.
+          </div>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#overview">
+              <img src="assets/balance.png" class="pixel-art" width="16" height="16" alt="">
+              Start the 30-Screen Tour
+            </a>
+            <a class="btn" href="#world">
+              <img src="assets/seedling.png" class="pixel-art" width="16" height="16" alt="">
+              See the Live In-Game HUD
+            </a>
+          </div>
+
+          <div class="stat-strip">
+            <div class="stat-box">
+              <div class="stat-val mono">24 Days</div>
+              <div class="stat-label">Continuous build from Dec 9 to Jan 1</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val mono">2,600+</div>
+              <div class="stat-label">Tradable &amp; non-tradable items priced live</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val mono">16 Hubs</div>
+              <div class="stat-label">Live HUD Overlays, SidePanel &amp; Full View</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val mono">100%</div>
+              <div class="stat-label">Read-only observer (never automates inputs)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCREEN #01 RIGHT ABOVE THE FOLD -->
+        <div class="hero-stage">
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#01</span>
+                <span class="shot-tag">Full-Screen Dashboard Overview (Dark Ultra FX)</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="01"
+              data-title="#01 | Full-Screen Dashboard Overview (Dark Ultra FX)"
+              data-caption="Your entire Sunflower Land portfolio, live tax deductions (-12.5% resources / -10% NFTs), animated outfitted Bumpkin hero, real-time VIP countdown timer, interactive Desert Island mini-map, and $FLOWER price chart in one glance."
+            >
+              <img src="screenshots/01.png" width="1920" height="1080" loading="eager" alt="Dashboard Overview Screen 01">
+            </div>
+            <div class="shot-body">
+              <h3>Your entire farm cockpit, minus the spreadsheet gymnastics</h3>
+              <p>
+                Open the extension full-screen or docked beside your farm. Your animated Bumpkin waves in your exact outfit, your island renders live on the right, and your net worth is already adjusted for <strong>your account&rsquo;s real withdrawal taxes</strong> (e.g. <span class="mono">-12.5% res / -10% NFT</span>) in FLW, USD, and your own local currency side by side.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY & SAFETY SECTION -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/scarecrow.png" class="pixel-art" width="18" height="18" alt="">
+              The Backstory
+            </div>
+            <h2>How a simple digging grid turned into a complete SFL suite</h2>
+            <p class="section-intro">
+              If you saw my promo video, this page walks through part of what&rsquo;s behind the scenes: what these core screens look like, how the live HUD changes everything in real time, and how it saves hours of manual checking (with even more unshown features still under wraps for launch).
+            </p>
+          </div>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-card">
+            <span class="story-date mono">Day 1 &middot; Dec 9</span>
+            <h3>Just a cleaner Desert Digging helper</h3>
+            <p>
+              I started simply trying to fix annoying sand-digging guesswork: track the 41 known patterns, spot Crab adjacency clues cleanly on top of the desert canvas, and rank the smartest next dig without wasting stamina or shovels.
+            </p>
+          </div>
+          <div class="story-card">
+            <span class="story-date mono">Days 2&ndash;18 &middot; Dec 10&ndash;26</span>
+            <h3>Putting live HUD math straight onto the game</h3>
+            <p>
+              Once the overlay engine worked cleanly without touching SFL&rsquo;s clicks, I kept asking: why am I alt-tabbing out of the game just to check Delivery margins, Pet Energy ratios, Basket values, Love Charms, or Shrine ROI? Putting every answer right over the game itself became the beating heart of the whole project.
+            </p>
+          </div>
+          <div class="story-card">
+            <span class="story-date mono">Days 19&ndash;24 &middot; Dec 27&ndash;Jan 1</span>
+            <h3>Polished down to every pixel</h3>
+            <p>
+              By New Year&rsquo;s Day, every screen synced across Dark Espresso and Light Parchment themes, 4 performance tiers, recursive <span class="mono">how?</span> breakdown trees, live bumpkin animation, local currencies, and razor-sharp in-game overlays, ready to head to browser extension stores soon.
+            </p>
+          </div>
+        </div>
+
+        <div class="pledge-banner">
+          <div class="pledge-text">
+            <strong>100% Read-Only &amp; Player-Safe Design:</strong> This extension never injects clicks, never automates farming actions, and never tampers with network requests. It passively reads public farm state via official endpoints alongside what is already on your screen, keeping your account completely aligned with Sunflower Land ToS.
+          </div>
+          <span class="pill pill-green">Zero Automation &middot; Pure Analytics</span>
+        </div>
+
+        <div class="chapter-pill-bar" aria-label="All walkthrough chapters">
+          <a class="chapter-chip" href="#overview">01&ndash;05 &middot; Overview &amp; Themes</a>
+          <a class="chapter-chip" href="#market">06&ndash;09 &middot; P2P Market &amp; Ledger</a>
+          <a class="chapter-chip" href="#deliveries">10&ndash;11 &middot; Deliveries &amp; Season</a>
+          <a class="chapter-chip" href="#world">12&ndash;17 &middot; Heart of the Suite: World HUD</a>
+          <a class="chapter-chip" href="#pets-basket">18&ndash;25 &middot; Pets, Basket, Love Charms &amp; Shrines</a>
+          <a class="chapter-chip" href="#digging">26&ndash;29 + #270 &middot; Digging Solver</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: OVERVIEW (02 - 05) -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/balance.png" class="pixel-art" width="18" height="18" alt="">
+              Chapter 1 &middot; Screens #01&ndash;#05
+            </div>
+            <h2>Overview, Flexible Layouts, Live Island &amp; Theme Parity</h2>
+            <p class="section-intro">
+              Stop doing mental tax math or opening spreadsheets just to check what your farm is actually worth after Island, VIP, and Shrine fees. Every view below stays legible whether you keep it wide on a second monitor or docked thin next to the game.
+            </p>
+          </div>
+        </div>
+
+        <div class="quote-strip">
+          <span>No more bloated "gross" illusions:</span> if your account tax is 12.5% on resources and 10% on NFTs, the extension subtracts it everywhere automatically before showing net value.
+        </div>
+
+        <div class="grid-2">
+          <!-- #02 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#02</span>
+                <span class="shot-tag">Expanded Navigation Rail &amp; Profile Sync Cue</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="02"
+              data-title="#02 | Expanded Sections Rail & Unsynced Social Prompt"
+              data-caption="Opening the full SECTIONS drawer keeps your outfitted waving Bumpkin and interactive island visible while gently telling players how to populate Followers & Following."
+            >
+              <img src="screenshots/02.png" width="1920" height="1080" loading="lazy" alt="Screen 02 Expanded sidebar and social cue">
+            </div>
+            <div class="shot-body">
+              <h3>Expandable Sections Drawer with Built-In Onboarding Cues</h3>
+              <ul class="bullet-list">
+                <li><strong>Smart space budgeting:</strong> Pulling open all 16 labelled sections leaves room cleanly for your waving Bumpkin hero and live island preview without crushing tables.</li>
+                <li><strong>Zero mystery fields:</strong> Because SFL&rsquo;s external API omits Follower/Following totals, the card guides you right inline: open your in-game profile once and it captures them automatically.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- #03 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#03</span>
+                <span class="shot-tag">Compact Mode &amp; Multi-Currency $FLOWER Chart</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="03"
+              data-title="#03 | Compact Desktop Overview & Live $FLOWER Terminal"
+              data-caption="Collapsed rail gives maximum chart room. Toggle top-level Display Currency across the whole suite, or inspect $FLOWER price in USD, INR, PKR, IDR, RUB, UAH, SGD, BRL, EUR, and PHP."
+            >
+              <img src="screenshots/03.png" width="1920" height="1080" loading="lazy" alt="Screen 03 Compact Overview and Currency Strip">
+            </div>
+            <div class="shot-body">
+              <h3>One-Click Currency Switching Across 10 Local Currencies</h3>
+              <ul class="bullet-list">
+                <li><strong>Holistic vs Chart-local toggles:</strong> Flip your global Display Currency at the top, or tap any local currency chip right on the <span class="mono">$FLOWER</span> panel without disturbing other screens.</li>
+                <li><strong>VIP timer down to the second:</strong> Tracks remaining active VIP time (<span class="mono">70d 14h 02m 50s</span>) or exact elapsed time since expiry, plus live Coin, Gem (100-pack ref), and Desert Treasure values.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- #04 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#04</span>
+                <span class="shot-tag">Full SFL Parchment Light Mode</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="04"
+              data-title="#04 | Warm Parchment Light Theme Parity"
+              data-caption="Prefer classic daylight Sunflower Land parchment tones over dark mode? Every panel, dropdown, badge, chart, and interactive island canvas switches cleanly without low-contrast glitches."
+            >
+              <img src="screenshots/04.png" width="1920" height="1080" loading="lazy" alt="Screen 04 Light Theme Overview">
+            </div>
+            <div class="shot-body">
+              <h3>Clean Parchment Light Theme (Zero Unstyled Controls)</h3>
+              <ul class="bullet-list">
+                <li><strong>Built-in visual parity:</strong> Warm cream surfaces, sepia borders, crisp readable typography, and themed custom dropdowns rather than default browser widgets.</li>
+                <li><strong>Synchronized everywhere:</strong> Your chosen Light or Dark theme automatically carries into the SidePanel, full Dashboard, and every in-game popup modal.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- #05 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#05</span>
+                <span class="shot-tag">Dark Ultra FX with Synced Social Stats &amp; Live Map</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="05"
+              data-title="#05 | Ultra FX Overview with Synced Followers & Following"
+              data-caption="After visiting your in-game profile once, Followers (350) & Following (516) stay synced alongside Social Points, Ascension level, copyable Farm ID, and your interactive 183-node Desert Island map."
+            >
+              <img src="screenshots/05.png" width="1920" height="1080" loading="lazy" alt="Screen 05 Synced Overview Ultra FX">
+            </div>
+            <div class="shot-body">
+              <h3>4 FX Performance Tiers &amp; Interactive Pixel-Art Farm Preview</h3>
+              <ul class="bullet-list">
+                <li><strong>Smooth or Potato-friendly:</strong> Dial between <span class="mono">Ultra FX</span>, <span class="mono">High</span>, <span class="mono">Medium</span>, and <span class="mono">Potato PC</span> in one click, even swapping the live pixel-art island renderer for a lightweight grid on low-spec hardware.</li>
+                <li><strong>Synced profile snapshot:</strong> Copy your Farm ID in one click and check exact active boosts (<span class="mono">94 Boosts Active</span>) before planning harvests.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: MARKET & LEDGER (06 - 09) -->
+    <section class="section" id="market">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/prize_ticket.png" class="pixel-art" width="18" height="18" alt="">
+              Chapter 2 &middot; Screens #06&ndash;#09
+            </div>
+            <h2>P2P Marketplace Browser, Item Terminal, Top 100 Holders &amp; Ledger</h2>
+            <p class="section-intro">
+              Built for farmers who want serious market depth, real orderbooks, honest holder rankings, and a persistent trade ledger that tracks actual realized profit instead of noisy guesses.
+            </p>
+          </div>
+        </div>
+
+        <div class="spotlight-stack">
+          <!-- #06 FULL WIDTH -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#06</span>
+                <span class="shot-tag">Unified Mini Marketplace: 2,603 Tradeables + Hover 24H Sparklines</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="06"
+              data-title="#06 | Unified Mini Marketplace (2,603 Tradeables)"
+              data-caption="Filter Resources, Collectibles, Wearables, Buds, Pet NFTs, Arbitrage & Craft Spreads, or My Trades. Inline 24h trend sparklines render live hover prices while custom Tax radios adjust Net value across every row."
+            >
+              <img src="screenshots/06.png" width="1920" height="1080" loading="lazy" alt="Screen 06 Unified Marketplace">
+            </div>
+            <div class="shot-body">
+              <h3>Browse All 2,603 P2P Items Sorted by What You Actually Own</h3>
+              <ul class="bullet-list">
+                <li><strong>Cumulative Inventory Value right in the list:</strong> Sort by <span class="mono">Holdings Value</span> to see your heaviest bags first (<span class="mono">Held Net: 1664.04 FLW</span> header tally updates dynamically).</li>
+                <li><strong>Inline tax calibration:</strong> Switch seamlessly between <span class="mono">My Farm (12.5% Res / 10% NFT)</span>, <span class="mono">Custom %</span>, or <span class="mono">Gross (0%)</span>, and hover any row&rsquo;s 24h sparkline for exact timestamped pricing without leaving the table.</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="grid-2">
+            <!-- #07 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#07</span>
+                  <span class="shot-tag">Item Price Terminal (Smooth / Line / Candle)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="07"
+                data-title="#07 | P2P Item Price History Terminal (Barley #257)"
+                data-caption="Full dual-axis history viewer with Smooth, Line, and Candlestick modes across SFL, USD, or BOTH axes simultaneously, plus Best Offer, Bid-Ask Spread, Floor, and 24h Liquidity stats."
+              >
+                <img src="screenshots/07.png" width="1920" height="1080" loading="lazy" alt="Screen 07 Item Price Terminal Barley">
+              </div>
+              <div class="shot-body">
+                <h3>Dual-Axis FLW &amp; USD Historical Terminal</h3>
+                <ul class="bullet-list">
+                  <li><strong>Three chart renderers:</strong> Toggle <span class="mono">Smooth</span>, <span class="mono">Line</span>, or <span class="mono">Candle</span> across <span class="mono">1D / 7D / 30D / ALL</span>, with synchronized FLW + USD crosshairs at each historical rate.</li>
+                  <li><strong>Real bid-ask clarity:</strong> Inspect Floor (Gross &amp; Tax-Net), Best Offer depth, spread percentage (<span class="mono">2.7%</span>), and millions of historical trades at a glance.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #08 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#08</span>
+                  <span class="shot-tag">Live Orderbook &amp; Top 100 Holders Leaderboard</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="08"
+                data-title="#08 | Live Orderbook & Top 100 Holder Concentration"
+                data-caption="Inspect live Listings and Offers, look up any holder across the Top 100 leaderboard, and see honest > #100 rank reporting plus the exact quantity needed to break into Top 100."
+              >
+                <img src="screenshots/08.png" width="1920" height="1080" loading="lazy" alt="Screen 08 Live Orderbook and Top 100 Holders">
+              </div>
+              <div class="shot-body">
+                <h3>Honest Top 100 Holder Intelligence &amp; Live Asks/Bids</h3>
+                <ul class="bullet-list">
+                  <li><strong>No fake ranks:</strong> When a farm sits outside the indexed Top 100 (or holds off-chain balance), it tells you honestly (<span class="mono">&gt; #100</span>) along with the exact unit gap (<span class="mono">+3,215 needed</span>) to crack #100.</li>
+                  <li><strong>Instant deep-dive links:</strong> Searchable Top 100 holders table paired with live market asks/bids and direct on-chain explorer links.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- #09 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#09</span>
+                <span class="shot-tag">Persistent Financial Ledger &amp; Marketplace Trading P&amp;L</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="09"
+              data-title="#09 | Persistent Transaction Ledger & Realized Trading P&L"
+              data-caption="Deduplicated marketplace history across Today, Rolling 7D, 30D, and Lifetime P&L. Splits Settled Trades, Realized P&L by Item, Open Orders, Top Trading Partners, and Offer vs Listing Tax Estimates."
+            >
+              <img src="screenshots/09.png" width="1920" height="1080" loading="lazy" alt="Screen 09 Persistent Transaction Ledger">
+            </div>
+            <div class="shot-body">
+              <h3>Realized Trading P&amp;L Without Phantom Inventory Swings</h3>
+              <ul class="bullet-list">
+                <li><strong>Noise-free ledger math:</strong> Snapshot diffs cancel out temporary mid-craft swings while marketplace sync deduplicates settled trades by trade ID across thousands of historical executions.</li>
+                <li><strong>Complete trading attribution:</strong> Track Rolling 7D net cashflow, Lifetime Profit, Offer vs Listing Tax Paid (<span class="mono">-0.74 FLW</span>), and who you trade with most.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: DELIVERIES & SEASON (10 - 11) -->
+    <section class="section" id="deliveries">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/prize_ticket.png" class="pixel-art" width="18" height="18" alt="">
+              Chapter 3 &middot; Screens #10&ndash;#11
+            </div>
+            <h2>Skill-Calibrated NPC Deliveries &amp; Seasonal Ticket Strategy</h2>
+            <p class="section-intro">
+              Stop skipping good orders by mistake or fulfilling bad ones because you forgot your Boosts or converted Coin rewards wrong in your head.
+            </p>
+          </div>
+        </div>
+
+        <div class="quote-strip">
+          <span>No more doing hours of calcs:</span> XP noise is stripped out of deliveries. Every NPC card tells you Cost vs Skill-Calibrated Reward at 0% Delivery Tax with an instant green Check or red Cross profit verdict.
+        </div>
+
+        <div class="grid-2">
+          <!-- #10 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#10</span>
+                <span class="shot-tag">NPC Deliveries: Skill Calibrated &amp; Zero XP Clutter</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="10"
+              data-title="#10 | Skill-Calibrated NPC Deliveries (24 Orders)"
+              data-caption="Green Checkmark = profitable delivery (+0.4269 FLW on Grimtooth, +0.5081 FLW on Grubnuk). Red Cross = money-losing order (-0.0465 FLW on Gordo). Automatically calibrates skills like Nom Nom III (+50%), Coin market conversion rates, and 0% Delivery Tax."
+            >
+              <img src="screenshots/10.png" width="1920" height="1080" loading="lazy" alt="Screen 10 Deliveries Profit and Loss">
+            </div>
+            <div class="shot-body">
+              <h3>Instant Green Profit / Red Deficit Calls Across All 24 Orders</h3>
+              <ul class="bullet-list">
+                <li><strong>Every boost accounted for:</strong> Automatically detects bonuses like <span class="mono">+50% NOM NOM III</span> (<span class="mono">Base 0.9 FLW -&gt; Reward 1.35 FLW</span>) and converts Coin orders at the live P2P Coins/FLW rate.</li>
+                <li><strong>Ready-to-ship visibility:</strong> Shows exact stock ready (<span class="mono">33 / 3 Anchovy</span>), total profitable FLW sitting on your board (<span class="mono">+4.447 FLW</span>), and ingredient costs per order.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- #11 -->
+          <article class="shot-card">
+            <div class="shot-bar">
+              <div class="shot-bar-left">
+                <span class="shot-num mono">#11</span>
+                <span class="shot-tag">Seasonal Megastore &amp; Budget Planner (Cave Dwellers)</span>
+              </div>
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <div
+              class="shot-media"
+              data-shot="11"
+              data-title="#11 | Seasonal Tickets & Stella Megastore Planner"
+              data-caption="Pick Megastore gear and collectibles (showing OWNED status, costs in FLW/Duende Caps/Clover Coins), subtract owned tickets automatically, factor in daily caps (+2 VIP, +1 Shoes, +1 Pants) and chapter time left to lock in your exact max FLW/Ticket target."
+            >
+              <img src="screenshots/11.png" width="1920" height="1080" loading="lazy" alt="Screen 11 Seasonal Tickets and Bounties Planner">
+            </div>
+            <div class="shot-body">
+              <h3>Know Your Exact Max FLW per Ticket Before Completing Orders</h3>
+              <ul class="bullet-list">
+                <li><strong>Checklist your Megastore goals:</strong> Select any chapter item (<span class="mono">Duende Monument</span>, Hourglasses, Wearables) or enter a custom ticket target while subtracting owned tickets automatically.</li>
+                <li><strong>Real daily cap calibration:</strong> Combines VIP bonuses, wearable ticket bonuses (<span class="mono">Duende Shoes / Pants</span>), remaining chapter bounty weeks, and budget limits into one clear ceiling (<span class="mono">&lt;= 0.8826 FLW / TKT</span>).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: THE HEART OF THE EXTENSION - ALERTS, WORLD HUD & CODEX OVERLAYS (12 - 17) -->
+    <section class="section" id="world">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/seedling.png" class="pixel-art" width="18" height="18" alt="">
+              Chapter 4 &middot; Screens #12&ndash;#17 &middot; Heart of the Extension
+            </div>
+            <h2>The Beating Heart: Live World HUD &amp; In-Game Overlays</h2>
+            <p class="section-intro">
+              Panels on the side are great, but the true magic happens right inside the game itself. Nothing beats opening your island, Codex, or Greenhouse and watching every single plot, oil rig, hive, and delivery light up live on the canvas with zero extra clicks.
+            </p>
+          </div>
+        </div>
+
+        <div class="quote-strip">
+          <span>Zero alt-tabbing, pure unfair clarity:</span> While you just play Sunflower Land normally, the HUD overlays stamp exact profit tags, timers, Oil burn math, Swarm alerts, and boosted harvest counts straight over the game screen.
+        </div>
+
+        <div class="spotlight-stack">
+          <!-- #12 & #13 -->
+          <div class="feature-split">
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#13</span>
+                  <span class="shot-tag">Full-Island Live World HUD (159 Nodes Lit Up at Once)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="13"
+                data-title="#13 | Live World HUD Contours Across Every Island Node"
+                data-caption="World HUD: ON (159) anchors crisp passive badges directly over Plots, Trees, Minerals, Oil Rigs (Oil +1.32), Greenhouse (GH +2.27), Composters, Beehives, Livestock, Shrines, and Pet Helpers without interrupting game clicks."
+              >
+                <img src="screenshots/13.png" width="1920" height="858" loading="lazy" alt="Screen 13 Full Farm World HUD Overlays">
+              </div>
+              <div class="shot-body">
+                <h3>Your Entire Island Lit Up Live Without Clicking a Single Building</h3>
+                <ul class="bullet-list">
+                  <li><strong>Every node speaks at a glance:</strong> Watch timers tick (<span class="mono">10h</span>, <span class="mono">13h</span>), spot expiring Shrines, see Oil profits (<span class="mono">Oil +1.32</span>), Greenhouse yields (<span class="mono">GH +2.27</span>), Compost margins, and <span class="mono">Pick!</span> tags stamped straight onto your land.</li>
+                  <li><strong>Strict click pass-through &amp; depth sorting:</strong> Overlays never hijack game clicks and automatically tuck cleanly behind foreground sprites and SFL tooltips.</li>
+                </ul>
+              </div>
+            </article>
+
+            <div class="spotlight-stack">
+              <!-- #12 -->
+              <article class="shot-card">
+                <div class="shot-bar">
+                  <div class="shot-bar-left">
+                    <span class="shot-num mono">#12</span>
+                    <span class="shot-tag">Power Skill Renewal Conflict Alerts</span>
+                  </div>
+                  <span class="zoom-hint">Click to zoom</span>
+                </div>
+                <div
+                  class="shot-media shot-media-compact"
+                  data-shot="12"
+                  data-title="#12 | Power Skill Renewal & Crop Finish Conflict Popups"
+                  data-caption="Alerts you when Petal Blessed, Instant Growth, or Greenhouse Guru renews well before planted crops finish (+12h 30m mismatch), with View Details & Snooze 15m controls."
+                >
+                  <img src="screenshots/12.png" width="915" height="827" loading="lazy" alt="Screen 12 Power Skill Renewal Notifications">
+                </div>
+                <div class="shot-body">
+                  <h3>Never Waste a Power Skill Cooldown</h3>
+                  <p>Tracks Tier-2 cooldowns like <span class="mono">Petal Blessed</span>, <span class="mono">Instant Growth</span>, and <span class="mono">Greenhouse Guru</span> against what is actually planted so skills never sit forgotten or fire off-schedule.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- #14 + #15 -->
+          <div class="feature-split">
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#15</span>
+                  <span class="shot-tag">In-Game Codex Delivery Overlays (Profit Glows Right Inside SFL!)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="15"
+                data-title="#15 | Live In-Game Codex Deliveries Overlays + SidePanel Sync"
+                data-caption="Transparent green profit glow (+0.20, +0.43, +0.51, +1.08) and red loss glow (-0.046, -1.94) sit directly inside the in-game Codex, showing exact Cost -> Reward (0% tax) on hover and keeping your SidePanel synced."
+              >
+                <img src="screenshots/15.png" width="1920" height="855" loading="lazy" alt="Screen 15 In-Game Codex Delivery Overlays">
+              </div>
+              <div class="shot-body">
+                <h3>Open the Codex and Winners Glow Green in Half a Second</h3>
+                <ul class="bullet-list">
+                  <li><strong>Read the whole board in one blink:</strong> Header telemetry pill (<span class="mono">Codex: 22+ / 2-</span>) summarizes every active order while each NPC card glows bright green or red with net profit or FLW/Ticket score.</li>
+                  <li><strong>Sticky hover cards &amp; <span class="mono">how?</span> drills:</strong> Hover any order (like <span class="mono">Victoria +0.20</span>) to inspect exact <span class="mono">Cost 0.58 -&gt; Reward 0.78 (0% tax)</span> without the tooltip flickering away.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #14 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#14</span>
+                  <span class="shot-tag">Close-Up Beehive Swarm &amp; Boosted Pick Multiplier</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media shot-media-compact"
+                data-shot="14"
+                data-title="#14 | Beehive Swarm! Status & Boosted Flower Pick Multipliers"
+                data-caption="Zoomed view of World HUD showing Inactive/Swarm! Beehive triggers right beside exact PRNG/boost-calibrated flower pick counts (Pick! 2x, Pick! 1x)."
+              >
+                <img src="screenshots/14.png" width="356" height="329" loading="lazy" alt="Screen 14 Beehive Swarm and Flower Bed Pick 2x">
+              </div>
+              <div class="shot-body">
+                <h3>No Vague Labels: Exact Harvest Multipliers (<span class="mono">Pick! 2x</span>) &amp; <span class="mono">Swarm!</span></h3>
+                <p>Forget squinting at honey bars or guessing drops. Beehives flash <span class="mono">Swarm!</span> when primed, while Flower Beds reveal your exact boost-calibrated yield (<span class="mono">Pick! 2x</span> vs <span class="mono">1x</span>) right over the petals.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- #16 + #17 -->
+          <div class="grid-2">
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#16</span>
+                  <span class="shot-tag">Inside the Greenhouse HUD (Live Pot Profit &amp; Oil Tank)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="16"
+                data-title="#16 | Inside the Greenhouse World HUD"
+                data-caption="Tracks Oil in Machine (8 Oil), active 12h grow timers, and real tax-net profit (+0.57 FLW) stamped neatly above every Greenhouse pot, synced next to Pets in your SidePanel."
+              >
+                <img src="screenshots/16.png" width="1920" height="853" loading="lazy" alt="Screen 16 Greenhouse Interior HUD">
+              </div>
+              <div class="shot-body">
+                <h3>Step Inside the Greenhouse and Every Pot Shows Live Net Profit</h3>
+                <ul class="bullet-list">
+                  <li><strong>Live Oil tank readout:</strong> Always know how much Oil sits inside the tank (<span class="mono">8 Oil in machine</span>) right above your pots.</li>
+                  <li><strong>Real net profit per pot:</strong> Each tile computes Seed cost, exact Oil burn, boosted yield multiplier, and farm tax automatically (<span class="mono">Rice +0.57</span>).</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#17</span>
+                  <span class="shot-tag">Greenhouse Hover: Perfect Breakdown + 10 Boosts Proven</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="17"
+                data-title="#17 | Greenhouse Tile Hover Proof & Active Boost Attribution"
+                data-caption="Perfect breakdown so no more mental maths: hovering any badge reveals Gross revenue, exact -12.5% tax (-0.20), boosted yield (4.15x Rice @ 0.3392), Seed (0.1478) + Oil (7x: 0.6913) inputs, Net = 1.41 - 0.84 = +0.57, and all 10 active boosts."
+              >
+                <img src="screenshots/17.png" width="1920" height="846" loading="lazy" alt="Screen 17 Greenhouse Hover Boost Attribution">
+              </div>
+              <div class="shot-body">
+                <h3>Perfect Breakdown, So No More Mental Maths</h3>
+                <ul class="bullet-list">
+                  <li><strong>Every Oil drop accounted for:</strong> Hover any badge to inspect <span class="mono">4.15x Rice</span> minus <span class="mono">Seed (0.1478 FLW)</span> and <span class="mono">Oil 7x (0.6913 FLW)</span>, leaving exact <span class="mono">+0.57 FLW</span> after <span class="mono">-12.5%</span> tax.</li>
+                  <li><strong>Exact boost stack listed:</strong> Credits <span class="mono">Nancy</span>, <span class="mono">Lunar Calendar</span>, <span class="mono">Time Warp Totem</span>, <span class="mono">Rice Panda</span>, <span class="mono">Glass Room I</span>, <span class="mono">Rice and Shine I</span>, <span class="mono">Greasy Plants I</span>, and <span class="mono">Bountiful Harvest</span>.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: IN-GAME OVERLAYS FOR PETS, BASKET, NON-TRADABLES & SHRINES (18 - 25) -->
+    <section class="section" id="pets-basket">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/basket.png" class="pixel-art" width="18" height="18" alt="">
+              Chapter 5 &middot; Screens #18&ndash;#25 &middot; Overlays Everywhere You Click
+            </div>
+            <h2>Pet Overlays, 100% Basket Valuation, Love Charms &amp; Shrines</h2>
+            <p class="section-intro">
+              Wait until you open a Pet modal, your Basket, Poppy&rsquo;s Codex, or the Shrine Shop inside the game. Almost every single slot, dish, retreat currency, and recipe gets stamped live with real tax-net value, plus clickable <span class="mono">how?</span> breakdowns that trace the math all the way to base seeds.
+            </p>
+          </div>
+        </div>
+
+        <div class="quote-strip">
+          <span>Perfect breakdown, so no more mental maths:</span> Whether it is a Fancy Fries Pet request, a Multi-Ingredient Obsidian Shrine, or Love Charms (150 = 1 FLW), click <span class="mono">how?</span> anywhere and read the exact math cleanly in two seconds.
+        </div>
+
+        <div class="spotlight-stack">
+          <div class="grid-2">
+            <!-- #18 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#18</span>
+                  <span class="shot-tag">In-Game Pet Modal Overlay: Profit Glow on Every Dish</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="18"
+                data-title="#18 | In-Game Pet Feed vs Fetch Overlay (Bison Lvl 46)"
+                data-caption="Green check on Fancy Fries (+0.07 net profit / 0.32 FLW return), red X on Cheese (-0.12) and Cabbage Cake (-0.72), calibrated using your Pet Level (+10) & Walrus Onesie (+5) bonuses against your best tax-net fetch rate (Wild Grass @ 0.00222 FLW/E)."
+              >
+                <img src="screenshots/18.png" width="1920" height="858" loading="lazy" alt="Screen 18 Pet Bison Feed Profit Overlay">
+              </div>
+              <div class="shot-body">
+                <h3>Never Feed a Money-Losing Pet Dish Again</h3>
+                <ul class="bullet-list">
+                  <li><strong>Benchmarked against best Fetch rate:</strong> Measures your Pet&rsquo;s exact Energy bonus (<span class="mono">Level 46 (+10) + Walrus Onesie (+5)</span>) multiplied by the highest tax-net FLW/Energy node it can fetch.</li>
+                  <li><strong>Overlays straight on SFL&rsquo;s modal:</strong> <span class="mono">Fancy Fries (+0.07 FLW)</span> glows bright green while <span class="mono">Cheese (-0.12)</span> and <span class="mono">Cabbage Cake (-0.72)</span> flag red instantly in-game and in your SidePanel.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #19 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#19</span>
+                  <span class="shot-tag">Clickable how? Equation Breakdown (Zero Guesswork)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="19"
+                data-title="#19 | Perfect Breakdown Modal (Bison: Cabbage Cake)"
+                data-caption="Perfect breakdown so no more mental maths: clicking how? opens an auto-sized popup showing Food Cost (1.09 FLW), Energy Return (0.37 FLW), Net Loss (-0.72 FLW), Bakery ingredients (Cabbage x90, Wheat x10, Egg x30 in FLW/Coins/INR), and ranked Fetch nodes."
+              >
+                <img src="screenshots/19.png" width="1920" height="844" loading="lazy" alt="Screen 19 Recursive how breakdown modal">
+              </div>
+              <div class="shot-body">
+                <h3>Perfect Breakdown on Any Dish in One Click (<span class="mono">how?</span>)</h3>
+                <ul class="bullet-list">
+                  <li><strong>Zero mental maths needed:</strong> Reads the full profit equation (<span class="mono">0.37 return - 1.09 cost = -0.72 LOSS</span>) followed by every input (<span class="mono">Cabbage x90</span>, <span class="mono">Wheat x10</span>, <span class="mono">Egg x30</span>) in three currencies.</li>
+                  <li><strong>Ranked Fetch table included:</strong> Compares <span class="mono">Wild Grass</span> (<span class="mono">0.00222 FLW/E [BEST]</span>) vs <span class="mono">Frost Pebble</span> vs non-P2P nodes (<span class="mono">Acorn</span>, <span class="mono">Fossil Shell</span>).</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid-2">
+            <!-- #20 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#20</span>
+                  <span class="shot-tag">In-Game Pet Fetch Tab Overlay (Best FLW/E Lit Green)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="20"
+                data-title="#20 | In-Game Pet Fetch Optimizer Overlay"
+                data-caption="Switches seamlessly to the Fetch tab inside the game modal, flagging Wild Grass as BEST (0.00222/E -> 0.44 FLW net), marking Locked/Non-P2P items honestly, and syncing identically with your SidePanel."
+              >
+                <img src="screenshots/20.png" width="1920" height="852" loading="lazy" alt="Screen 20 Pet Fetch Optimizer">
+              </div>
+              <div class="shot-body">
+                <h3>Your Best Fetch Target Highlights Right Inside the Game Modal</h3>
+                <ul class="bullet-list">
+                  <li><strong>Clear winner lit up:</strong> <span class="mono">1.10 x Wild Grass</span> lights up green with <span class="mono">BEST 0.00222/E (0.44)</span> while secondary and non-P2P items stay cleanly separated.</li>
+                  <li><strong>Zero horizontal scroll beside it:</strong> SidePanel shows every Pet&rsquo;s rankable fetch table side by side cleanly without ugly scrollbars.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #21 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#21</span>
+                  <span class="shot-tag">100% Live Basket Overlay (USD Mode, Total Stamped Above)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="21"
+                data-title="#21 | In-Game Basket USD Overlay (Tools, Feeds, Crops & More)"
+                data-caption="Shows cumulative Basket worth ($91.1) in the top floating bar while stamping tax-net unit and stack values over every slot: Sand Shovels, Picks, Rods, Feeds, and Crops with sticky hover details."
+              >
+                <img src="screenshots/21.png" width="1920" height="852" loading="lazy" alt="Screen 21 In-Game Basket USD Overlay">
+              </div>
+              <div class="shot-body">
+                <h3>Nearly Every Single Basket Slot Stamped Live With Real Worth</h3>
+                <ul class="bullet-list">
+                  <li><strong>Instant Basket subtotal bar:</strong> Watch <span class="mono">Basket: $91.1</span> live-update right above your inventory with <span class="mono">ON | USD | Tune</span> controls always at hand.</li>
+                  <li><strong>Sticky interactive tooltips:</strong> Move your cursor onto the tooltip to read unit price, stack value, or click <span class="mono">how?</span> without the popup disappearing mid-move.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #22 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#22</span>
+                  <span class="shot-tag">Love Charm Non-Tradable Valuation + Breakdown Modal</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="22"
+                data-title="#22 | Non-Tradable Retreat Valuation (Love Charm Breakdown)"
+                data-caption="Perfect breakdown so no more mental maths! Items not sold directly on P2P (like Love Charms, Cheers, Coupons, Tickets, and Treasures) still get exact math valuation: Love Charm derived at 150 = 1 FLW (0.007 FLW / Net 4.53 FLW for 680)."
+              >
+                <img src="screenshots/22.png" width="1920" height="849" loading="lazy" alt="Screen 22 Love Charm Non-Tradable Valuation">
+              </div>
+              <div class="shot-body">
+                <h3>Perfect Breakdown for Non-Tradables Too: Zero Mental Maths!</h3>
+                <ul class="bullet-list">
+                  <li><strong>Nothing left unpriced:</strong> Even retreat and coupon currencies get researched conversion math, valuing <span class="mono">Love Charm x680</span> cleanly at <span class="mono">150 = 1 FLW</span> (<span class="mono">4.53 FLW</span> / <span class="mono">INR 32.8</span> net) with one click to verify why.</li>
+                  <li><strong>Full recipe chains down to base items:</strong> Cooked dishes, potions, mutant crops, crustaceans, and retreat items all trace back cleanly to base values.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #23 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#23</span>
+                  <span class="shot-tag">Parchment Light Mode Parity on In-Game Modals</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="23"
+                data-title="#23 | Light Theme Mode for In-Game Breakdown Modals & Basket"
+                data-caption="Flipping your extension theme to Parchment Light instantly transforms in-game how? breakdown modals and SidePanel cards to crisp warm daylight tones without missing a border."
+              >
+                <img src="screenshots/23.png" width="1920" height="861" loading="lazy" alt="Screen 23 Light Mode In-Game Popup">
+              </div>
+              <div class="shot-body">
+                <h3>Matching Light Parchment In-Game Breakdown Modals</h3>
+                <ul class="bullet-list">
+                  <li><strong>Seamless visual harmony:</strong> Switch to Light Theme and even your in-game floating modals and <span class="mono">how?</span> breakdown windows match Sunflower Land&rsquo;s parchment UI cleanly.</li>
+                  <li><strong>Switch FLW / USD / Local in one tap:</strong> View the same <span class="mono">1177 FLW</span> Basket total and Love Charm math across any currency effortlessly.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #24 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#24</span>
+                  <span class="shot-tag">Poppy Bounties Codex Overlays (49+ Winners Lit Up Live!)</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="24"
+                data-title="#24 | Poppy Bounties Codex Overlay (49+ / 7- @ <= 0.80 FLW/TKT)"
+                data-caption="Evaluates every weekly Flower, Fish, Crustacean, and Exotic bounty directly against your seasonal FLW/Ticket target, stamping green checkmarks with exact FLW cost per ticket right inside the Codex."
+              >
+                <img src="screenshots/24.png" width="1920" height="850" loading="lazy" alt="Screen 24 Poppy Bounties Overlays">
+              </div>
+              <div class="shot-body">
+                <h3>49+ Worthwhile Bounties Green-Lit Across Poppy&rsquo;s Entire Codex</h3>
+                <ul class="bullet-list">
+                  <li><strong>Benchmarked to YOUR seasonal ceiling:</strong> Uses your live Target Planner limit (<span class="mono">Tgt &lt;= 0.80 FLW/TKT</span>) to green-flag affordable Flower, Fish, Crustacean, and Exotic turn-ins directly inside the Codex.</li>
+                  <li><strong>Chapter catches covered too:</strong> Values even non-tradable seasonal catches and exotics accurately alongside P2P market flowers.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #25 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#25</span>
+                  <span class="shot-tag">Tune Drawer, Local Currencies (PHP) &amp; Shrine Craft Costs</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="25"
+                data-title="#25 | Inline Tune Settings & Shrine Craft Valuations (PHP Currency)"
+                data-caption="Click Tune right on the floating pill to swap Local Currency (PHP, INR, PKR, IDR, USD...), toggle Account Tax (12.5%), adjust badge position, toggle dark/light overlay theme, and check multi-ingredient Shrine crafting costs (Obsidian Shrine: PHP 138 | 38,326c)."
+              >
+                <img src="screenshots/25.png" width="1920" height="861" loading="lazy" alt="Screen 25 Tune Menu and Obsidian Shrine PHP">
+              </div>
+              <div class="shot-body">
+                <h3>Live <span class="mono">Tune</span> Controls &amp; Every Shrine Ingredient Priced</h3>
+                <ul class="bullet-list">
+                  <li><strong>Per-ingredient &amp; full Shrine totals:</strong> Prices every single crafting material right above its icon alongside the combined craft bill (<span class="mono">Obsidian Shrine: PHP 138 | 38,326c</span> for 14d Bulk Harvest).</li>
+                  <li><strong>Instant customization on-screen:</strong> Swap local fiat currency (<span class="mono">PHP</span>, <span class="mono">INR</span>, <span class="mono">PKR</span>, <span class="mono">IDR</span>, <span class="mono">BRL</span>...), tax mode, badge placement, and popup theme without leaving SFL.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: WHERE IT ALL BEGAN - DESERT DIGGING SOLVER (26, 270, 27, 28, 29) -->
+    <section class="section" id="digging">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/sand_drill.png" class="pixel-art" width="18" height="18" alt="">
+              Chapter 6 &middot; Screens #26, #270 &amp; #27&ndash;#29 &middot; Origin Story
+            </div>
+            <h2>Where It All Began: Live Desert Digging Overlays &amp; Solver</h2>
+            <p class="section-intro">
+              Before the Market Terminal, Pets math, or Codex overlays existed, Day 1 started right here in the Desert, figuring out how to overlay patterns directly onto the sand and recalculate odds live after every shovel click.
+            </p>
+          </div>
+        </div>
+
+        <div class="quote-strip">
+          <span>Every dig shifts the entire board:</span> Uncover Crabs, Sand, Treasures, or Artefacts in-game and the adaptive backtracking + EV solver instantly updates every remaining square cleanly in real time.
+        </div>
+
+        <div class="spotlight-stack">
+          <!-- #26 + #270 SIDE BY SIDE DIGGING HEROES -->
+          <div class="grid-2">
+            <!-- #26 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#26</span>
+                  <span class="shot-tag">Live In-Game Digging HUD + Synced 10x10 SidePanel Solver</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="26"
+                data-title="#26 | Live Desert Digging HUD + SidePanel Probability Solver"
+                data-caption="In-game MID-RANGE HUD displays Exchange Rates, Treasure Stat P&L, Active Boosts (Meerkat, Bionic Drill, Treasure Map), Tool Costs per dig, Found items, Colour Legend, and Known Formations, paired live with SidePanel hit percentages."
+              >
+                <img src="screenshots/26.png" width="1920" height="854" loading="lazy" alt="Screen 26 Live Digging HUD and Solver">
+              </div>
+              <div class="shot-body">
+                <h3>Auto-Opening Desert Overlays + Full Live Dig Economics</h3>
+                <ul class="bullet-list">
+                  <li><strong>Auto-switches on Beach entry:</strong> Walk into the Desert in-game and the extension smoothly brings up the <span class="mono">Digging Assistant</span> (or shows a crisp 1-click launcher if collapsed).</li>
+                  <li><strong>True profit awareness:</strong> Compares live P2P <span class="mono">Sand Shovel</span> cost per dig against Coins earned, <span class="mono">Meerkat</span>, <span class="mono">Bionic Drill</span>, and <span class="mono">Treasure Map (+20%)</span> bonuses.</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- #270 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#270</span>
+                  <span class="shot-tag">Smart Next-Move Advisor, 41 Formations &amp; Practice Mode</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="270"
+                data-title="#270 | Digging Assistant: Smart Next-Move Advisor & Formation Library (41)"
+                data-caption="Inside Digging Assistant: tracks Digs Left (32/39), Storm Reset countdown, Artefacts (0/3), Daily Streak (10), ranks the #1 EV tile ((5,3) EV 68 · ~60% Vase HIEROGLYPH · 3-tile probe), logs Excavated Findings, and includes an authentic animated Practice Board."
+              >
+                <img src="screenshots/270.png" width="1920" height="1080" loading="lazy" alt="Screen 270 Smart Next-Move Advisor and Live Board">
+              </div>
+              <div class="shot-body">
+                <h3>Ranked Best Tile EV + Animated Practice Mode (No Shovels Risked)</h3>
+                <ul class="bullet-list">
+                  <li><strong>Smart Next-Move Advisor:</strong> Ranks candidate tiles by expected Coin EV and formation probe coverage (<span class="mono">#1 Tile (5, 3) EV 68 &middot; ~60% Vase HIEROGLYPH</span>).</li>
+                  <li><strong>Authentic Practice Board inside:</strong> Pick Easy, Medium, or Hard setups, watch your outfitted Bumpkin walk &amp; shovel twice before revealing hits, and expand full-screen before spending real tools.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- #27, #28, #29 -->
+          <div class="grid-3">
+            <!-- #27 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#27</span>
+                  <span class="shot-tag">Full-Screen Crisp 10x10 Overlay Grid</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="27"
+                data-title="#27 | Clean Full-Screen Aligned Desert Grid Overlay"
+                data-caption="Pixel-aligned 10x10 grid stamped cleanly over the Desert with instant Alt/Opt+1..6 & Alt/Opt+P / Alt/Opt+H keyboard shortcuts and live summary strip (0 sure digs, 93 maybes, 0 safe-empty)."
+              >
+                <img src="screenshots/27.png" width="1920" height="860" loading="lazy" alt="Screen 27 Clean Full Screen Digging Overlay">
+              </div>
+              <div class="shot-body">
+                <h3>Minimal Aligned Grid Overlay</h3>
+                <p>Snaps cleanly onto the Desert canvas (<span class="mono">Alt/Opt+1</span> re-snap) so clues sit directly over sand tiles with zero clutter.</p>
+              </div>
+            </article>
+
+            <!-- #28 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#28</span>
+                  <span class="shot-tag">30 Visual Themes &amp; Glass Overlay Effects</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="28"
+                data-title="#28 | Custom Neon / Frosted Glass Digging Theme (One of 30 Themes)"
+                data-caption="Switch between 30 built-in Digging Overlay themes or craft your own colors, borders, and glow intensities, styled cleanly around your Bumpkin and Desert arena."
+              >
+                <img src="screenshots/28.png" width="1920" height="858" loading="lazy" alt="Screen 28 Neon Purple Digging Overlay Theme">
+              </div>
+              <div class="shot-body">
+                <h3>30 Built-In Overlay Styles &amp; Theme Builder</h3>
+                <p>Give your Desert arena custom glass tinting, border accents, or low-distraction outlines tailored to your setup.</p>
+              </div>
+            </article>
+
+            <!-- #29 -->
+            <article class="shot-card">
+              <div class="shot-bar">
+                <div class="shot-bar-left">
+                  <span class="shot-num mono">#29</span>
+                  <span class="shot-tag">Multi-Color Probability Heatmap Overlay</span>
+                </div>
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <div
+                class="shot-media"
+                data-shot="29"
+                data-title="#29 | Live Multi-Color Heatmap Over All 100 Desert Tiles"
+                data-caption="Instantly paints every un-dug tile by probability tier, turning solver math into instant visual feedback right inside the Desert without ever clicking away."
+              >
+                <img src="screenshots/29.png" width="1920" height="862" loading="lazy" alt="Screen 29 Multi-Color Heatmap Overlay">
+              </div>
+              <div class="shot-body">
+                <h3>Instant Heatmap Probability Tint</h3>
+                <p>See high-odds zones, crab-adjacent danger rings, and dead safe zones color-coded at a glance while keeping <span class="mono">Known Formations</span> pinned beside you.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVEN MORE MODULES + LAUNCH SURPRISES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <img src="assets/crab.png" class="pixel-art" width="18" height="18" alt="">
+              And Remember: This Isn&rsquo;t Everything Yet
+            </div>
+            <h2>Still Unshown Inside: Watchlists, Alerts &amp; Surprises Waiting for You</h2>
+            <p class="section-intro">
+              Those 30 screenshots are only part of the extension. We kept whole hubs unshown here so you still get plenty to discover on Day 1.
+            </p>
+          </div>
+        </div>
+
+        <div class="extras-grid">
+          <div class="extra-card">
+            <h4>Custom Watchlists &amp; Desktop Popup Alerts</h4>
+            <p>Set alerts on P2P items, $FLOWER swings, and held bag targets with 1-minute alarm polling, top-drop in-game toasts, and frameless desktop notification popups.</p>
+          </div>
+          <div class="extra-card">
+            <h4>Skill Lab &amp; 13-Tree FLW/Day Simulator</h4>
+            <p>Plan any Bumpkin respec across all 13 trees (167+ skills, including Cave &amp; Ascension). Toggle possessed vs planned skills and inspect before/after FLW/day impact.</p>
+          </div>
+          <div class="extra-card">
+            <h4>The Bumpkins &amp; Friend Profit Races</h4>
+            <p>Look up farms, compare two builds side-by-side across assets and skills, and track friend/guild growth races across 1d, 7d, and 30d net worth deltas.</p>
+          </div>
+          <div class="extra-card">
+            <h4>Boost-Calibrated Calculators &amp; XP Planner</h4>
+            <p>Full batch shopping lists for all 89 cooked dishes, Crops, Fruits, Animals (Lvls 0&ndash;15), Composters, Salt nodes, and a complete Bumpkin XP Level Planner.</p>
+          </div>
+          <div class="extra-card">
+            <h4>Fishing Optimizer &amp; 16 Crustacean Traps</h4>
+            <p>Reels-calibrated cast EV across standard, aged, and Fish Market baits, complete 9-piece Marine Marvel map tracking, and live Crab/Mariner Pot timers.</p>
+          </div>
+          <div class="extra-card">
+            <h4>Potion House, Flower Trees &amp; More Surprises</h4>
+            <p>Live auto-syncing Potion House solver, 53-flower crossbreeding goal tree, UTC Daily Checklist, Calendar alerts, and extra quality-of-life touches saved for launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL COMING SOON CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-panel">
+          <div class="eyebrow-row" style="justify-content:center;margin-bottom:14px;">
+            <span class="pill pill-green"><span class="dot-live"></span> Preparing Store Release</span>
+          </div>
+          <h2>Coming Soon to Browser Extension Web Stores</h2>
+          <p>
+            After 24 days of building, testing, and refining every formula and overlay, <strong>The Sunflower Land Game Extension!</strong> is almost ready for players everywhere. Follow along on X for store launch updates and sneak peeks of what we haven&rsquo;t even shown yet.
+          </p>
+          <div class="store-badges">
+            <span class="store-pill">Chrome Web Store (Soon)</span>
+            <span class="store-pill">Microsoft Edge &amp; Brave Compatible</span>
+            <span class="store-pill">AES-256-GCM Local Vault</span>
+            <span class="store-pill">100% Read-Only SFL Companion</span>
+          </div>
+          <div class="hero-cta-row" style="justify-content:center;margin-bottom:0;">
+            <a class="btn btn-primary" href="#top">Back to Top</a>
+            <a class="btn" href="#world">Jump Back to Live Overlays</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>The Sunflower Land Game Extension!</strong> | Built by AADARSH (JUST-RELAXX) &middot; Unofficial player companion tool.</span>
+      <span>Read-only architecture &middot; Market &amp; leaderboard API data powered in part by <a href="https://sfl.world" target="_blank" rel="noopener noreferrer">SFL.world</a> &middot; Coming soon to extension stores.</span>
+    </div>
+  </footer>
+
+  <!-- HD LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Zoom Viewer">
+    <div class="lightbox-top">
+      <div class="lightbox-meta">
+        <span class="lightbox-title" id="lbTitle">Screenshot</span>
+        <span class="lightbox-count mono" id="lbCount">1 / 30</span>
+      </div>
+      <div class="lightbox-controls">
+        <button class="lightbox-btn" id="lbPrev" type="button">&larr; Prev</button>
+        <button class="lightbox-btn" id="lbNext" type="button">Next &rarr;</button>
+        <button class="lightbox-btn" id="lbClose" type="button">Close (Esc)</button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lbImg" src="" alt="">
+    </div>
+    <div class="lightbox-caption" id="lbCaption"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
