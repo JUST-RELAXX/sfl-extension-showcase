@@ -4,5 +4,5 @@ Interactive visual walkthrough and 24-day build story for **The Sunflower Land G
 
 ## Highlights
 - Responsive SFL Dark Espresso & Warm Parchment Light theme switcher
-- 30 full-resolution interactive walkthrough screens (`#01` to `#29` + `#270` Digging Solver) with keyboard-accessible HD Lightbox (`ArrowLeft` / `ArrowRight` / `Esc`)
+- 32 full-resolution interactive walkthrough screens (`#01` to `#29`, `#270` Digging Solver, plus In-Game Kitchen & Marketplace HUD Overlays) with keyboard-accessible HD Lightbox (`ArrowLeft` / `ArrowRight` / `Esc`)
 - Static, zero-dependency HTML/CSS/JS showcase optimized for fast edge delivery on Vercel
