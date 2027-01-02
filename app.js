@@ -38,9 +38,10 @@
     if (progressBar) progressBar.style.width = `${pct.toFixed(1)}%`;
 
     let activeId = "";
-    const offset = scrollTop + 130;
+    const offset = scrollTop + 140;
     for (const sec of sections) {
-      if (sec.offsetTop <= offset) {
+      const top = sec.getBoundingClientRect().top + scrollTop;
+      if (top <= offset) {
         activeId = `#${sec.id}`;
       }
     }
@@ -51,6 +52,11 @@
 
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+
+  if (window.location.hash === "#opening-video") {
+    const videoEl = document.getElementById("overview");
+    if (videoEl) videoEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 
   // Interactive HD Screenshot Lightbox
   const mediaEls = Array.from(document.querySelectorAll("[data-shot]"));

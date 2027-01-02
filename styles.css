@@ -65,10 +65,15 @@ html[data-theme="light"] {
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 96px;
+  scroll-padding-top: 108px;
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
+}
+
+.hero-stage[id],
+.section[id] {
+  scroll-margin-top: 108px;
 }
 
 body {
